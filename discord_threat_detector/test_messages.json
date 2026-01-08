@@ -1,0 +1,16 @@
+[
+  {
+    "ID": "123456789",
+    "Timestamp": "2026-01-08T12:00:00Z",
+    "Contents": "Hey! Claim your free Discord Nitro here: bit.ly/fake-nitro-gift",
+    "Attachments": [
+      {"filename": "premium_unlocker.exe"}
+    ]
+  },
+  {
+    "ID": "987654321",
+    "Timestamp": "2026-01-08T12:05:00Z",
+    "Contents": "Connect your wallet to verify ownership: metamask-secure.io",
+    "Attachments": []
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "total_messages": 2,
+  "detections": [
+    {
+      "message_id": "123456789",
+      "pattern": "malicious_link",
+      "description": "Detected malicious_link pattern in message",
+      "iocs": [
+        {
+          "type": "file",
+          "value": "e",
+          "risk": 80
+        }
+      ]
+    },
+    {
+      "message_id": "123456789",
+      "pattern": "executable_attach",
+      "description": "Detected executable_attach in attachment premium_unlocker.exe",
+      "iocs": [
+        {
+          "type": "file",
+          "value": "premium_unlocker.exe",
+          "risk": 80
+        }
+      ]
+    }
+  ],
+  "risk_score": 80,
+  "playbooks": [
+    "Immediate isolation recommended",
+    "Scan device with EDR/AV",
+    "Revoke Discord tokens/sessions",
+    "Change passwords",
+    "Report to Discord support"
+  ],
+  "summary": "2 threats detected in 2 messages \u2013 potential stealer campaign."
+}
